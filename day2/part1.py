@@ -1,6 +1,6 @@
 def solution(filename):
     d = {'r': 1, 'o': 2, 'y': 3, 'g': 4, 'b': 5, 'v': 6}
-    with open("input.txt", "r") as f:
+    with open(filename, "r") as f:
         l = f.readlines()
     l = l[0].strip()
 
